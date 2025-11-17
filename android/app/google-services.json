@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "266319212572",
+    "project_id": "sushant-25f99",
+    "storage_bucket": "sushant-25f99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266319212572:android:84740e8d422460d05c2fd9",
+        "android_client_info": {
+          "package_name": "com.example.demochatapp.demochatapp.chatappsujal.sushantchatapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "266319212572-nnkoneh1o94unkrebmaa4lq1ns1mvp68.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCp1vWujIgHkzpOa5LhzPw8Dqyrp6y585c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "266319212572-nnkoneh1o94unkrebmaa4lq1ns1mvp68.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
